@@ -4,7 +4,7 @@ import {
   BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, 
   Cell, PieChart, Pie, Legend 
 } from 'recharts';
-import { Income } from '../types';
+import { Income } from './types';
 
 interface IncomeChartsProps {
   incomes: Income[];
