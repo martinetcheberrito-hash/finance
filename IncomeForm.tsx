@@ -1,6 +1,6 @@
 
 import React, { useState } from 'react';
-import { Income, IncomeCategory } from '../types';
+import { Income, IncomeCategory } from './types';
 
 interface IncomeFormProps {
   onAdd: (incomes: Omit<Income, 'id'>[]) => void;
