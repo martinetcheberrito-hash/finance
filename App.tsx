@@ -2,11 +2,11 @@
 import React, { useState, useMemo, useEffect } from 'react';
 import { Income } from './types';
 import { INITIAL_DATA } from './constants';
-import StatCard from './components/StatCard';
-import IncomeCharts from './components/IncomeCharts';
-import IncomeTable from './components/IncomeTable';
-import IncomeForm from './components/IncomeForm';
-import MonthTabs from './components/MonthTabs';
+import StatCard from './StatCard';
+import IncomeCharts from './IncomeCharts';
+import IncomeTable from './IncomeTable';
+import IncomeForm from './IncomeForm';
+import MonthTabs from './MonthTabs';
 
 const App: React.FC = () => {
   const [incomes, setIncomes] = useState<Income[]>(() => {
