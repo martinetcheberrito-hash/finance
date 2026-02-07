@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { Income } from '../types';
+import { Income } from './types';
 
 interface IncomeTableProps {
   incomes: Income[];
